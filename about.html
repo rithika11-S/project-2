@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About & Contact</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f6f8;
+    }
+    .hero-section {
+      background: url('./back1.jpg') no-repeat center center/cover;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+    .hero-section h1 {
+      font-size: 48px;
+      font-weight: bold;
+    }
+    .hero-section p {
+      font-size: 20px;
+      max-width: 700px;
+      margin: auto;
+    }
+    .about-section, .contact-section {
+      padding: 60px 20px;
+    }
+    .about-section h2, .contact-section h2 {
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+    .contact-form {
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.05);
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #222;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+        <section id="nav">
+        <header class="p-3 text-bg-dark">
+            <div class="container">
+                <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start"> <a
+                        href="/" class="d-flex align-items-center mb-2 mb-lg-0 text-white text-decoration-none"> <svg
+                            class="bi me-2" width="40" height="32" role="img" aria-label="Bootstrap">
+                            <use xlink:href="#bootstrap"></use>
+                        </svg> </a>
+                    <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0">
+                        <li><a href="./index.html" class="nav-link px-2 text-secondary">Home</a></li>
+                        <li><a href="./plants.html" class="nav-link px-2 text-white">plants</a></li>
+                        <li><a href="./plantcare.html" class="nav-link px-2 text-white">plantcare</a></li>
+                        <li><a href="./about.html" class="nav-link px-2 text-white">About</a></li>
+                    </ul>
+                    <form class="col-12 col-lg-auto mb-3 mb-lg-0 me-lg-3" role="search"> <input type="search"
+                            class="form-control form-control-dark text-bg-dark" placeholder="Search..."
+                            aria-label="Search"> </form>
+                        <div class="text-end"><a href="./form.html" class="btn btn-outline-light me-2">Login</a>
+                            <a href="./form.html" class="btn btn-warning">Sign-up</a></div>
+                </div>
+            </div>
+        </header>
+    </section>
+
+  <section class="hero-section">
+    <h1>Welcome to GreenLeaf</h1>
+    <p>Your one-stop destination for all plant care needs, fertilizers, and eco-friendly gardening tips.</p>
+  </section>
+
+  <section class="about-section container">
+    <h2 class="text-center">About Us</h2>
+    <p class="text-center">
+      At GreenLeaf, we believe in nurturing nature. Our mission is to help you build a greener space by offering healthy indoor plants,
+      eco-friendly fertilizers, and expert plant care advice. Whether you're a seasoned plant parent or just getting started, we're here to grow with you.
+    </p>
+  </section>
+
+  <section class="contact-section container">
+    <h2 class="text-center">Contact Us</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <form class="contact-form">
+          <div class="mb-3">
+            <label for="name" class="form-label">Your Name</label>
+            <input type="text" class="form-control" id="name" placeholder="name">
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Your Email</label>
+            <input type="email" class="form-control" id="email" placeholder="email">
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Your Message</label>
+            <textarea class="form-control" id="message" rows="5" placeholder="Write your message here..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-success w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 GreenLeaf. All rights reserved.
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
